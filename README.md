@@ -1,1 +1,17 @@
-Komei debe ser una tienda enfocada en la venta de peluches personalizados hechos a mano
+1 - Komei Peluches
+
+E-commerce en construcción. 
+Sitio especializado en la venta personalizada de pelcuhes 
+confeccionados a mano, envios a todo el país
+
+2 - Tecnologías
+
+React 19
+Vite
+JavaScript
+npm
+
+3 - Instalación y ejecuión
+
+$ npm install
+$ npm run dev
